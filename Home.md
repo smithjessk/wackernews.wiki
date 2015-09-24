@@ -1,1 +1,1 @@
-Why the fuck are you reading this?
+Why are you here?
